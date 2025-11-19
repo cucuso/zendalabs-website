@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zendalabs | AI Website Builder</title>
+    <meta name="description" content="Zendalabs - Generate your dream landing page in seconds with AI.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">ZENDALABS</div>
+        <nav>
+            <ul>
+                <li><a href="#product">Product</a></li>
+                <li><a href="#templates">Templates</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-split-left">
+                <div class="hero-content">
+                    <h1 class="hero-title">Describe it. <br> See it. <br> <span class="highlight-text">Launch it.</span>
+                    </h1>
+                    <p class="hero-subtitle">Generate your dream landing page in seconds with the power of AI. Just type
+                        and watch it build.</p>
+
+                    <div class="ai-input-container">
+                        <input type="text" class="ai-input"
+                            placeholder="e.g., A coffee shop in Tokyo with a minimalist vibe...">
+                        <button class="btn-generate">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 4V20M20 12H4" stroke="white" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            Generate
+                        </button>
+                    </div>
+                    <p class="input-note">Try it now. No credit card required.</p>
+                </div>
+            </div>
+            <div class="hero-split-right">
+                <div id="canvas-container"></div>
+            </div>
+        </section>
+
+        <section id="features" class="content-section">
+            <div class="container">
+                <h2 class="section-title">Built for Speed</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="icon-box">⚡</div>
+                        <h3>Instant Generation</h3>
+                        <p>From text prompt to fully coded website in under 30 seconds.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-box">🎨</div>
+                        <h3>Infinite Customization</h3>
+                        <p>Don't like the style? Ask AI to "make it pop" or "make it dark".</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon-box">💻</div>
+                        <h3>Export Code</h3>
+                        <p>Get clean, production-ready HTML & CSS. No lock-in.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2024 Zendalabs. Building the future.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
